@@ -59,6 +59,12 @@
     unityhub
   ];
 
+  # While it's not fixed.
+  nixpkgs.config.permittedInsecurePackages = [
+    "clion-2026.2.4.1"
+    "rider-2026.2.4"
+  ];
+
   # Firefox
   programs.firefox.enable = true;
 
