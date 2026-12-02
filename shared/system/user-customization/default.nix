@@ -50,6 +50,7 @@
   };
 
   environment.sessionVariables = {
+    KWIN_WAYLAND_SUPPORT_COMMIT_TIMING_V1 = "1";
     KWIN_WAYLAND_SUPPORT_XX_PIP_V1 = "1"; # Experimental wayland pip protocol.
     NIXOS_OZONE_WL = "1"; # Use ozone wayland.
   };

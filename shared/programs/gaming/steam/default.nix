@@ -13,6 +13,7 @@
             PROTON_DISCORD_BRIDGE = "1";
             LOW_LATENCY_LAYER = "1";
             VKD3D_CONFIG = "descriptor_heap";
+            VKD3D_FRAME_RATE = "72";
             MANGOHUD = "1";
           };
         };
