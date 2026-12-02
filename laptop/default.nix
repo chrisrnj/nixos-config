@@ -8,9 +8,7 @@
     ./ssh
   ];
 
-  # Currently failing to compile on aarch64.
-  services.scx-loader.enable = lib.mkForce false;
-
+  # Required for hardware accelerated video on Asahi.
   environment.sessionVariables = {
     MOZ_USE_XINPUT2 = "1";
     MOZ_DISABLE_RDD_SANDBOX = "1";
