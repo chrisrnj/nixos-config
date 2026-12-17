@@ -12,7 +12,6 @@
             PROTON_FSR4_UPGRADE = "1";
             PROTON_DISCORD_BRIDGE = "1";
             VKD3D_CONFIG = "descriptor_heap";
-            VKD3D_FRAME_RATE = "72";
             MANGOHUD = "1";
           };
         };
