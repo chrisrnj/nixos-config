@@ -13,7 +13,7 @@
   };
 
   # Xbox Controller driver
-  hardware.xpadneo.enable = true;
+#   hardware.xpadneo.enable = true;
 
   # NTSync
   boot.kernelModules = [ "ntsync" ];
