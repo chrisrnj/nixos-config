@@ -1,4 +1,4 @@
-{ ... }:
+{ lib, pkgs, ... }:
 
 {
   imports = [
@@ -8,7 +8,24 @@
     ./ssh
   ];
 
-  # Required for hardware accelerated video on Asahi.
+  # Workaround for background brightness not changing until system suspend and wake (AsahiLinux/linux#499).
+  systemd.user.services.backlight-kick = {
+    wantedBy = [ "graphical-session.target" ];
+    after = [ "graphical-session.target" ];
+    serviceConfig.Type = "oneshot";
+    script =
+      let
+        kscreen-doctor = lib.getExe' pkgs.kdePackages.libkscreen "kscreen-doctor";
+      in
+      ''
+        sleep 5
+        ${kscreen-doctor} --dpms off
+        sleep 1
+        ${kscreen-doctor} --dpms on
+      '';
+  };
+
+  # Workaround required for hardware accelerated video on Asahi.
   environment.sessionVariables = {
     MOZ_USE_XINPUT2 = "1";
     MOZ_DISABLE_RDD_SANDBOX = "1";
