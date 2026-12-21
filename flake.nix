@@ -36,7 +36,6 @@
 
   outputs = inputs@{ self, nixpkgs, ... }: {
     nixosConfigurations.Chris = nixpkgs.lib.nixosSystem {
-      specialArgs = { inherit inputs; };
       system = "x86_64-linux";
       modules = [
         ({
@@ -45,6 +44,7 @@
 
         inputs.lanzaboote.nixosModules.lanzaboote
         inputs.nixpkgs-xr.nixosModules.nixpkgs-xr
+        inputs.nixcord.nixosModules.nixcord
         inputs.chaotic.nixosModules.default
 
         ./shared
@@ -52,7 +52,6 @@
       ];
     };
     nixosConfigurations.MacBook-Air-de-Christiano = nixpkgs.lib.nixosSystem {
-      specialArgs = { inherit inputs; };
       system = "aarch64-linux";
       modules = [
         ({
@@ -60,6 +59,7 @@
         })
 
         inputs.apple-silicon.nixosModules.default
+        inputs.nixcord.nixosModules.nixcord
         inputs.chaotic.nixosModules.default
 
         ./shared

@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ ... }:
 
 {
   # Set your time zone.
@@ -30,9 +30,9 @@
       "uinput"
       "wheel"
     ];
-    packages = with pkgs; [
+#     packages = with pkgs; [
     #  thunderbird
-    ];
+#     ];
   };
 
   # Fonts.

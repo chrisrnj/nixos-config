@@ -1,4 +1,4 @@
-{ config, options, pkgs, lib, ... }:
+{ config, lib, pkgs, ... }:
 
 let
   x11-environment = "xcb XAUTHORITY=$(${lib.getExe' pkgs.findutils "find"} /run/user/1000 -maxdepth 1 -name 'xauth_*' | ${lib.getExe' pkgs.coreutils "head"} -n1) DISPLAY=:0";

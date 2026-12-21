@@ -8,11 +8,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797704395,
-        "narHash": "sha256-hmVGEjn4uAQ/sVBYN2cLdJiwcgA8bb6biy245KIuAI8=",
+        "lastModified": 1797826446,
+        "narHash": "sha256-bjlMT9OEv7hTEyyW58gW1uUUFSHbxh/V5RNDr50MfVw=",
         "owner": "nix-community",
         "repo": "nixos-apple-silicon",
-        "rev": "f92ecad322f43c687448bd4bac9fc533848ef6bb",
+        "rev": "8b7294c0160810bd70cc1e49f025a51ea133fe24",
         "type": "github"
       },
       "original": {
@@ -303,11 +303,11 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1797738460,
-        "narHash": "sha256-Z7d9cQ/3Ik3l9MY2aORdu9yc55U133hH0r00kJrUz5c=",
+        "lastModified": 1797826110,
+        "narHash": "sha256-9BpxJ/7mKj8uzTO89DHNm6XRuEAg3vCUY8nygkhsf6Q=",
         "owner": "nix-community",
         "repo": "nixpkgs-xr",
-        "rev": "ae2c1ccde14148e2a7d00877d80d8c09da246eda",
+        "rev": "906b005efc3f14085fbaf2f2ccf26b99d95fde47",
         "type": "github"
       },
       "original": {

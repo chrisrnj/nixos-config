@@ -1,4 +1,4 @@
-{ pkgs, inputs, lib, ... }:
+{ lib, pkgs, ... }:
 
 {
   imports =
@@ -46,7 +46,7 @@
     qbittorrent
     unrar
     mpv
-#     handbrake
+    handbrake
     ffmpeg
     filezilla
     yt-dlp
@@ -54,7 +54,7 @@
     stremio-linux-shell
   ]
   # These currently only have support for x86_64-linux, but it would be nice to have them working on both systems.
-  ++ lib.optionals (pkgs.stdenv.hostPlatform.system == "x86_64-linux") [
+  ++ lib.optionals pkgs.stdenv.hostPlatform.isx86_64 [
     dropbox
     unityhub
   ];

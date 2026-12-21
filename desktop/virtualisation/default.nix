@@ -1,4 +1,4 @@
-{ lib, pkgs, ... }:
+{ ... }:
 
 {
   boot.initrd.kernelModules = [
@@ -10,7 +10,7 @@
   boot.kernelParams = [
     "intel_iommu=on"
     "iommu=pt"
-    # The following params are for better performance in exchange of a less vulnerable kernel.
+    # The following params are for better performance in exchange for a more vulnerable kernel.
 #     "initcall_blacklist=sysfb_init"
 #     "video=efifb:off"
 #     "pcie_aspm=off"

@@ -1,9 +1,8 @@
-{ lib, pkgs, ... }:
+{ pkgs, ... }:
 
 {
   imports = [
     ./steam
-    ./vr
   ];
 
   services.ananicy = {
@@ -21,8 +20,7 @@
   environment.systemPackages = with pkgs; [
     mangohud
     prismlauncher
-  ] ++ lib.optionals (pkgs.stdenv.hostPlatform.system == "x86_64-linux") [
-    heroic
+#     heroic # Waiting for PR #605185 to arrive in nixos-unstable
   ];
 
   # GPU Screen Recorder

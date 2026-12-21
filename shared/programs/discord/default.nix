@@ -1,8 +1,6 @@
-{ inputs, lib, pkgs, ... }:
+{ ... }:
 
 {
-  imports = [ inputs.nixcord.nixosModules.nixcord ];
-
   programs.nixcord = {
     enable = true;
     user = "christiano"; # Needed for system-level config

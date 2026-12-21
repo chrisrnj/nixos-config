@@ -18,7 +18,7 @@
   # Java
   programs.java = {
     enable = true;
-    package = pkgs.openjdk25;#temurin-bin-25;
+    package = pkgs.temurin-bin-25;
     binfmt = true;
   };
 }

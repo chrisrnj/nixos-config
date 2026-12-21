@@ -2,7 +2,7 @@
 # your system.  Help is available in the configuration.nix(5) man page
 # and in the NixOS manual (accessible by running ‘nixos-help’).
 
-{ config, pkgs, lib, inputs, ... }:
+{ pkgs, ... }:
 
 {
   boot = {
@@ -55,19 +55,6 @@
     usbutils
     gdb
   ];
-
-  # Auto upgrade daily
-  system.autoUpgrade = {
-    enable = true;
-    flake = inputs.self.outPath;
-    flags = [
-      "--print-build-logs"
-      "--recreate-lock-file" #deprecated
-      "--cores 8"
-      "--max-jobs 4"
-    ];
-    dates = "weekly";
-  };
 
   # Periodic garbage collection and cleaning old generations
   nix.gc = {
