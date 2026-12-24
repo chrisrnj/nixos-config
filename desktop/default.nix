@@ -11,7 +11,7 @@
     ../optional/secureboot
   ];
 
-  boot.kernelPackages = pkgs.linuxPackages_testing;
+  boot.kernelPackages = pkgs.linuxPackages_latest;
 
   # Update rtl8761bu bluetooth dongle firmware.
   hardware.firmware =
