@@ -20,7 +20,7 @@
   environment.systemPackages = with pkgs; [
     mangohud
     prismlauncher
-#     heroic # Waiting for PR #605185 to arrive in nixos-unstable
+    heroic
   ];
 
   # GPU Screen Recorder
