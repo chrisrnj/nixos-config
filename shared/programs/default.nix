@@ -39,7 +39,7 @@
     gcc
     gradle_9
     gradle-completion
-    python3
+#     python315
 
     # Tools
     easyeffects
