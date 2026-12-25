@@ -50,7 +50,7 @@
     ffmpeg
     filezilla
     yt-dlp
-    proton-vpn
+#     proton-vpn
     stremio-linux-shell
   ]
   # These currently only have support for x86_64-linux, but it would be nice to have them working on both systems.
