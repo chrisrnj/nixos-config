@@ -2,12 +2,12 @@
 
 {
   imports = [
-    ./amdgpu
     ./hardware-configuration.nix # Include the results of the hardware scan.
     ./networking
     ./programs
     ./ssh
 #     ./virtualisation
+    ../optional/amdgpu
     ../optional/secureboot
   ];
 
