@@ -9,6 +9,7 @@
   # WiVRn
   services.wivrn = {
     enable = true;
+    autoStart = true;
     openFirewall = true;
     highPriority = true;
     steam = {
