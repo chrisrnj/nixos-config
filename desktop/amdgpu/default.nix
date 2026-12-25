@@ -9,7 +9,7 @@
   hardware.amdgpu = {
     initrd.enable = true;
     opencl.enable = true;
-    zluda.enable = true;
+#     zluda.enable = true;
   };
 
   nixpkgs.config.rocmSupport = true;
