@@ -18,7 +18,7 @@
         kscreen-doctor = lib.getExe' pkgs.kdePackages.libkscreen "kscreen-doctor";
       in
       ''
-        sleep 5
+        sleep 1
         ${kscreen-doctor} --dpms off
         sleep 1
         ${kscreen-doctor} --dpms on
