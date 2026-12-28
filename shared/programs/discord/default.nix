@@ -16,7 +16,7 @@
       clear-urls.enable = true;
       disable-call-idle.enable = true;
       double-click-voice-channel.enable = true;
-      fakenitro.enable = true;
+#       fakenitro.enable = true;
 #       fixImagesQuality.enable = true;
       fix-embeds.enable = true;
       game-activity-toggle.enable = true;
