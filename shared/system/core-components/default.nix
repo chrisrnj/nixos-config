@@ -15,9 +15,7 @@
     ];
   };
 
-  environment.variables = {
-    VDPAU_DRIVER = "va_gl";
-  };
+  environment.variables.VDPAU_DRIVER = "va_gl";
 
   # RT Kit for Pipewire and other apps.
   security.rtkit.enable = true;
@@ -48,6 +46,7 @@
 
   # Enable CUPS to print documents.
   services.printing.enable = true;
+
   services.avahi = {
     enable = true;
     nssmdns4 = true;
@@ -58,12 +57,4 @@
     enable = true;
     package = pkgs.usbmuxd2;
   };
-
-  # Some programs need SUID wrappers, can be configured further or are
-  # started in user sessions.
-  # programs.mtr.enable = true;
-  # programs.gnupg.agent = {
-  #   enable = true;
-  #   enableSSHSupport = true;
-  # };
 }

@@ -94,6 +94,8 @@
   # KDE Partition manager
   programs.partition-manager.enable = true;
 
+  programs.mtr.enable = true;
+
   # Waydroid
   virtualisation.waydroid.enable = true;
 }
