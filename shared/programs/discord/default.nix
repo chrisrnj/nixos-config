@@ -33,7 +33,7 @@
         memberList = false;
         messageHeaders = false;
       };
-#       quickMention.enable = true;
+      quick-mention.enable = true;
       relationship-notifier.enable = true;
       stream-codec-selector.enable = true;
 #       voiceMessages.enable = true;
