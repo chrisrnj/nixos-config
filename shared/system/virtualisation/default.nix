@@ -3,6 +3,7 @@
 {
   users.users.christiano.extraGroups = [ "libvirtd" ];
 
+  # Virt-manager
   programs.virt-manager.enable = true;
 
   services.spice-vdagentd.enable = true;
@@ -38,4 +39,7 @@
   ];
 
   networking.firewall.trustedInterfaces = [ "virbr0" ];
+
+  # Waydroid
+  virtualisation.waydroid.enable = true;
 }
