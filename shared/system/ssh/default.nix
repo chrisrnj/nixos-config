@@ -16,6 +16,7 @@
     enableAskPassword = true;
     hosts = {
       "github.com" = {
+        order = 100;
         IdentityFile = "/home/christiano/.ssh/github";
         IdentitiesOnly = true;
       };
