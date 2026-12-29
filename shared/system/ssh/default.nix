@@ -4,6 +4,7 @@
   # Enable the OpenSSH daemon.
   services.openssh = {
     enable = true;
+    authorizedKeysInHomedir = false;
     settings = {
       PasswordAuthentication = false;
       KbdInteractiveAuthentication = false;
@@ -13,14 +14,13 @@
   programs.ssh = {
     startAgent = true;
     enableAskPassword = true;
-    extraConfig = ''
-      Host github.com
-        IdentityFile /home/christiano/.ssh/github
-        IdentitiesOnly yes
-    '';
+    hosts = {
+      "github.com" = {
+        IdentityFile = "/home/christiano/.ssh/github";
+        IdentitiesOnly = true;
+      };
+    };
   };
 
-  environment.variables = {
-    SSH_ASKPASS_REQUIRE = "prefer";
-  };
+  environment.variables.SSH_ASKPASS_REQUIRE = "prefer";
 }
