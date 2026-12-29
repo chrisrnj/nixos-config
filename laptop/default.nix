@@ -25,10 +25,12 @@
       '';
   };
 
-  # Workaround required for hardware accelerated video on Asahi.
   environment.sessionVariables = {
+    # Workaround required for firefox hardware accelerated video on Asahi.
     MOZ_USE_XINPUT2 = "1";
     MOZ_DISABLE_RDD_SANDBOX = "1";
+    # Fix SDL mouse sensitivity issue on touchpads.
+    SDL_MOUSE_RELATIVE_SYSTEM_SCALE = "1";
   };
 
   nixpkgs.hostPlatform = "aarch64-linux";
